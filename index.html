@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#211c19">
+<title>THE GREAT WAR ARCHIVE | มหาสงครามโลกครั้งที่ 1</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap');
+:root{--ink:#211c19;--paper:#eee5d1;--paper2:#f8f1e2;--red:#8c302b;--muted:#776b5b;--line:#c9b99b;--gold:#b69a68}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Prompt',sans-serif;line-height:1.75}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.topbar{position:sticky;top:0;z-index:20;background:#211c19f2;color:#f6eddb;border-bottom:1px solid #9b8060}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 22px;gap:18px}.brand{font-family:'Kanit';font-weight:700;letter-spacing:1px}.brand span{color:#c56c60}.navlinks{display:flex;gap:17px;flex-wrap:wrap;font-size:13px;color:#e6d9c2}.navlinks a:hover{color:#e2a49a}.menu{display:none;background:none;border:1px solid #85735e;color:#fff;padding:5px 10px;border-radius:6px}
+.hero{min-height:560px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#171614ed 0%,#211c19d9 48%,#211c1980),url('https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=2000&q=85') center/cover;color:#f7edda}
+.hero:after{content:"";position:absolute;inset:14px;border:1px solid #c4a77a66;pointer-events:none}.hero-inner{max-width:1180px;width:100%;margin:auto;padding:90px 34px;position:relative;z-index:1}.eyebrow{color:#d79b8e;letter-spacing:3px;font-size:12px;font-weight:600}.hero h1{font-family:'Kanit';font-size:clamp(42px,7vw,82px);line-height:1.12;margin:14px 0 18px;max-width:850px}.hero h1 span{color:#c66a5f}.hero p{max-width:650px;color:#e2d5c1;font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;border:1px solid #c5a477;padding:10px 18px;color:#fff4df;background:#8c302b;border-radius:3px;font-weight:500}.btn.secondary{background:transparent}.stamp{display:inline-block;border:2px solid #b65d51;color:#d98a7c;padding:4px 10px;transform:rotate(-4deg);font-size:12px;letter-spacing:2px;margin-top:24px}
+.wrap{max-width:1120px;margin:auto;padding:65px 24px}.section-kicker{color:var(--red);font-size:12px;letter-spacing:2px;font-weight:700}.section-title{font-family:'Kanit';font-size:clamp(29px,4vw,42px);line-height:1.25;margin:8px 0 12px}.lead{max-width:780px;color:#655b4e}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}.stat{background:#e3d7bf;border:1px solid var(--line);padding:20px;text-align:center}.stat strong{display:block;color:var(--red);font:700 32px 'Kanit'}.stat small{color:#625747}
+.paper-card{background:var(--paper2);border:1px solid var(--line);padding:24px;box-shadow:5px 5px 0 #d7c8ac;position:relative}.paper-card:before{content:"ARCHIVE // DOSSIER";display:block;color:var(--red);font-size:10px;letter-spacing:2px;margin-bottom:8px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tag{display:inline-block;color:var(--red);border:1px solid #b8796c;padding:2px 8px;font-size:11px;letter-spacing:1px}.two-sides{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:25px}.side{padding:24px;border:1px solid var(--line);background:#e4d8c1}.side h3{font-family:'Kanit';font-size:24px;margin:0}.side .countries{color:var(--red);font-weight:600}.side ul{padding-left:20px;margin-bottom:0}
+.timeline{position:relative;margin:32px 0 0;padding-left:28px}.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#a54b42}.event{position:relative;padding:0 0 24px 20px}.event:before{content:"";position:absolute;left:-26px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--red);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--red)}.event time{font-weight:700;color:var(--red)}.event h3{margin:3px 0;font-family:'Kanit';font-size:21px}.event p{margin:0;color:#62584c}
+.people{font-family:'Kanit';font-size:21px;color:var(--red);margin:0}.small{font-size:13px;color:#756957}
+.feature{display:flex;gap:16px;align-items:flex-start}.feature .symbol{font-size:30px;min-width:42px}.feature h3{font-family:'Kanit';margin:0 0 4px}.feature p{margin:0;color:#655b4e}
+.quote{border-left:4px solid var(--red);padding:15px 20px;background:#e2d6c0;color:#514638;margin:25px 0;font-style:italic}
+.quiz{background:#26211d;color:#f4ead7;padding:28px;border:1px solid #9b8060}.quiz h3{font-family:'Kanit';font-size:25px;margin-top:0}.question{border-top:1px solid #665647;padding:15px 0}.question p{font-weight:500;margin:0 0 8px}.option{display:block;margin:7px 0;color:#e4d8c5}.option input{accent-color:#b75c50;margin-right:8px}.result{font-weight:600;color:#e4a096;margin-top:15px}.quiz button{background:#8c302b;border:1px solid #c58a7d;color:#fff;padding:9px 18px;margin-top:10px}
+footer{background:#211c19;color:#d8cbb7;padding:35px 24px;text-align:center;border-top:4px solid var(--red)}footer strong{font-family:'Kanit';font-size:20px}footer p{font-size:12px;color:#aa9b86;margin:6px}
+.searchbox{display:flex;gap:8px;margin:20px 0}.searchbox input{flex:1;min-width:0;padding:11px 13px;border:1px solid var(--line);background:#f9f2e4;font:inherit}.searchbox button{background:var(--ink);color:#fff;border:0;padding:0 16px}.hidden{display:none!important}
+@media(max-width:760px){.nav{align-items:flex-start}.menu{display:block}.navlinks{display:none;position:absolute;top:53px;left:0;right:0;background:#211c19;padding:15px 22px;flex-direction:column}.navlinks.open{display:flex}.hero{min-height:520px}.hero-inner{padding:75px 26px}.stats{grid-template-columns:repeat(2,1fr)}.grid2,.grid3,.two-sides{grid-template-columns:1fr}.wrap{padding:48px 20px}.hero p{font-size:15px}}
+
+.game-shell{background:#26211d;color:#f4ead7;border:1px solid #9b8060;padding:clamp(20px,4vw,38px);max-width:850px;margin:28px auto 0;box-shadow:8px 8px 0 #d4c4a6}.game-intro{text-align:center}.game-emblem{font-size:42px;color:#d5b47d}.game-intro h3{font:600 29px 'Kanit';margin:12px 0 4px}.game-intro p{color:#cbbda8}.name-label{display:block;text-align:left;max-width:440px;margin:25px auto 7px;font-size:14px}.player-name{display:block;width:100%;max-width:440px;margin:auto;padding:12px 14px;background:#f6eddb;border:1px solid #b69a68;color:#211c19;font:inherit}.game-btn{background:#8c302b;border:1px solid #c58a7d;color:white;padding:11px 22px;margin-top:18px;font:500 15px 'Prompt';cursor:pointer}.game-note{font-size:12px!important}.game-top,.timer-line{display:flex;justify-content:space-between}.game-top{font-weight:600;color:#e6c99c}.progress-track,.timer-track{height:7px;background:#57483b;margin:12px 0 22px}.progress-track div,.timer-track div{height:100%;width:0;background:#c18e55;transition:width .3s}.timer-line{font-size:13px;color:#d9c9ae}.timer-line strong{color:#e8a096;font-size:19px}.timer-track{height:5px;margin:5px 0 25px}.timer-track div{background:#b95a4e}.question-panel{background:#332a23;border:1px solid #74604b;padding:clamp(18px,3vw,28px)}.question-topic{font-size:10px;letter-spacing:2px;color:#d59a8e}.question-panel h3{font:500 23px 'Kanit';line-height:1.45;margin:8px 0 20px}.answer-options{display:grid;gap:10px}.answer-choice{display:block;text-align:left;width:100%;padding:12px 14px;background:#40352c;border:1px solid #76634f;color:#f4ead7;font:inherit;cursor:pointer}.answer-choice:disabled{cursor:default}.answer-choice.correct{background:#244b3a;border-color:#6eaa87}.answer-choice.wrong{background:#5b302d;border-color:#c4776e}.answer-feedback{min-height:28px;margin-top:14px;color:#e7cda4;font-size:14px}.answer-feedback.good{color:#9dd4ae}.answer-feedback.bad{color:#e79a90}.game-result-card{text-align:center}.result-score{font:700 52px 'Kanit';color:#e5b77b}.result-status{font:600 25px 'Kanit'}.certificate{margin-top:24px;text-align:center}.certificate canvas{display:block;width:100%;height:auto;aspect-ratio:2000/1414;box-shadow:0 8px 24px #0008}.certificate-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:16px}.certificate-actions button{background:#8c302b;color:white;border:1px solid #c58a7d;padding:9px 16px;font:inherit;cursor:pointer}.certificate-actions button:disabled{opacity:.6;cursor:wait}.certificate-actions .again{background:#55483a;border-color:#8a7760}
+ .helper{display:grid;margin:-10px 0 14px}.helper>*{grid-area:1/1}.helper-wait{align-self:center;justify-self:center;font-size:12px;color:#a8987f;border:1px dashed #6d5b49;border-radius:20px;padding:4px 14px;text-align:center}.helper-pop{display:flex;align-items:center;gap:12px;min-height:134px;visibility:hidden}.chibi{width:118px;height:125px;flex:none;overflow:visible}.helper-bubble{position:relative;flex:1;background:#f8f1e2;color:#34291f;border:2px solid #c5a477;border-radius:14px;padding:9px 14px;font-size:14px;line-height:1.55}.helper-bubble:before{content:"";position:absolute;left:-8px;top:50%;width:12px;height:12px;margin-top:-7px;background:#f8f1e2;border-left:2px solid #c5a477;border-bottom:2px solid #c5a477;transform:rotate(45deg)}.helper-bubble b{display:block;color:#8c302b;font-family:'Kanit';font-size:15px}.helper.show .helper-wait{visibility:hidden}.helper.show .helper-pop{visibility:visible;animation:helperIn .45s cubic-bezier(.2,1.5,.4,1)}.helper.show .chibi{animation:helperBob 1.4s ease-in-out .45s infinite}.helper.show .heart{animation:heartFloat 1.3s ease-in-out infinite}.helper.show .h2{animation-delay:.3s}.helper.show .h3{animation-delay:.6s}@keyframes heartFloat{50%{transform:translateY(-5px) scale(1.15)}}@keyframes helperIn{from{opacity:0;transform:translateX(-30px) scale(.85)}}@keyframes helperBob{50%{transform:translateY(-5px)}}@media(prefers-reduced-motion:reduce){.helper *{animation:none!important}}
+@media print{body *{visibility:hidden!important}#certificate,#certificate canvas{visibility:visible!important}#certificate{position:absolute;left:0;top:0;width:100%;margin:0}#certificate canvas{box-shadow:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}.certificate-actions{display:none!important}@page{size:A4 landscape;margin:0}}
+</style>
+</head>
+<body>
+<header class="topbar"><nav class="nav"><a class="brand" href="#home">THE GREAT WAR <span>ARCHIVE</span></a><button class="menu" id="menuBtn" aria-label="เปิดเมนู">☰</button><div class="navlinks" id="navlinks"><a href="#overview">ภาพรวม</a><a href="#causes">สาเหตุ</a><a href="#alliances">คู่สงคราม</a><a href="#timeline">เส้นเวลา</a><a href="#warfare">สงครามอุตสาหกรรม</a><a href="#outcome">ผลลัพธ์</a><a href="#quiz">แบบทดสอบ</a></div></nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner"><div class="eyebrow">HISTORICAL KNOWLEDGE PROJECT · 1914—1918</div><h1>มหาสงครามโลก<br><span>ครั้งที่ 1</span></h1><p>เปิดแฟ้มประวัติศาสตร์ สำรวจจุดเริ่มต้นของความขัดแย้งระดับโลก การแบ่งขั้วอำนาจ เทคโนโลยีสงคราม และการเปลี่ยนแปลงที่ส่งผลต่อโลกยุคใหม่</p><div class="hero-actions"><a class="btn" href="#overview">เริ่มสำรวจแฟ้มข้อมูล</a><a class="btn secondary" href="#timeline">ดูเส้นเวลาเหตุการณ์</a></div><div class="stamp">CLASSIFIED // HISTORY DOSSIER</div></div></section>
+<section class="wrap" id="overview"><div class="section-kicker">01 // OVERVIEW</div><h2 class="section-title">ภาพรวมของมหาสงคราม</h2><p class="lead">สงครามโลกครั้งที่ 1 เกิดขึ้นระหว่าง ค.ศ. 1914–1918 เริ่มต้นจากความขัดแย้งในยุโรป ก่อนขยายตัวเป็นสงครามที่เกี่ยวข้องกับหลายภูมิภาคและมหาอำนาจทั่วโลก สงครามสิ้นสุดลงด้วยการสงบศึกในวันที่ 11 พฤศจิกายน ค.ศ. 1918</p><div class="stats"><div class="stat"><strong>1914–1918</strong><small>ช่วงเวลาของสงคราม</small></div><div class="stat"><strong>4 ปี</strong><small>ความขัดแย้งยืดเยื้อ</small></div><div class="stat"><strong>4</strong><small>จักรวรรดิใหญ่ล่มสลาย</small></div><div class="stat"><strong>11 พ.ย.</strong><small>วันลงนามสงบศึก ค.ศ. 1918</small></div></div><div class="quote">สงครามครั้งนี้เปลี่ยนแปลงทั้งพรมแดน การเมือง เศรษฐกิจ และความสัมพันธ์ระหว่างประเทศ พร้อมทิ้งบทเรียนสำคัญเกี่ยวกับผลกระทบของความขัดแย้ง</div></section>
+<section class="wrap" id="causes" style="background:#e5dac5;max-width:none"><div style="max-width:1072px;margin:auto"><div class="section-kicker">02 // ROOTS OF CONFLICT</div><h2 class="section-title">ดินปืนแห่งยุโรป: ปัจจัยก่อนสงคราม</h2><p class="lead">ก่อนปี 1914 ยุโรปมีความตึงเครียดสะสมจากการแข่งขันและความขัดแย้งหลายด้าน ซึ่งทำให้เหตุการณ์เฉพาะหน้าสามารถลุกลามเป็นสงครามขนาดใหญ่ได้</p><div class="grid3" style="margin-top:25px"><article class="paper-card"><span class="tag">01</span><h3>ชาตินิยม</h3><p>ความภาคภูมิใจและความต้องการอำนาจของชาติ รวมถึงความปรารถนาในการปกครองตนเองของชนชาติต่าง ๆ</p></article><article class="paper-card"><span class="tag">02</span><h3>จักรวรรดินิยม</h3><p>การแข่งขันแสวงหาอาณานิคม ทรัพยากร และอิทธิพลระหว่างมหาอำนาจ</p></article><article class="paper-card"><span class="tag">03</span><h3>การแข่งขันทางทหาร</h3><p>การเสริมกำลังทหารบกและกองทัพเรือ ทำให้ประเทศต่าง ๆ ระมัดระวังและหวาดระแวงกันมากขึ้น</p></article><article class="paper-card"><span class="tag">04</span><h3>ระบบพันธมิตร</h3><p>ข้อตกลงระหว่างประเทศทำให้ความขัดแย้งที่เริ่มจากคู่กรณีไม่กี่ประเทศขยายวงกว้างได้</p></article><article class="paper-card"><span class="tag">05</span><h3>ความตึงเครียดในบอลข่าน</h3><p>พื้นที่บอลข่านเป็นบริเวณที่มีความขัดแย้งด้านชาติพันธุ์และผลประโยชน์ของมหาอำนาจ</p></article><article class="paper-card"><span class="tag">06</span><h3>การลอบปลงพระชนม์</h3><p>การลอบปลงพระชนม์อาร์ชดยุกฟรานซ์ เฟอร์ดินานด์ เป็นชนวนเหตุสำคัญที่เร่งให้วิกฤตการณ์ปะทุขึ้น</p></article></div></div></section>
+<section class="wrap" id="alliances"><div class="section-kicker">03 // ALLIANCE SYSTEM</div><h2 class="section-title">เครือข่ายพันธมิตร: สองขั้วอำนาจ</h2><p class="lead">ก่อนสงคราม ประเทศมหาอำนาจในยุโรปแบ่งกลุ่มพันธมิตรหลัก การเข้าร่วมของประเทศต่าง ๆ เปลี่ยนแปลงได้ตามสถานการณ์ระหว่างสงคราม</p><div class="two-sides"><div class="side"><span class="tag">ALLIED POWERS</span><h3>ไตรภาคี / ฝ่ายสัมพันธมิตร</h3><p class="countries">สหราชอาณาจักร · ฝรั่งเศส · รัสเซีย</p><ul><li>ร่วมมือกันถ่วงดุลอำนาจของเยอรมนี</li><li>มีเครือข่ายพันธมิตรและดินแดนในหลายภูมิภาค</li><li>ต่อมามีประเทศอื่นเข้าร่วม รวมถึงสหรัฐอเมริกา</li></ul></div><div class="side"><span class="tag">CENTRAL POWERS</span><h3>มหาอำนาจกลาง</h3><p class="countries">เยอรมนี · ออสเตรีย-ฮังการี · จักรวรรดิออตโตมัน · บัลแกเรีย</p><ul><li>เป็นกลุ่มประเทศที่ร่วมรบอยู่ฝ่ายเดียวกัน</li><li>มีกำลังทหารและอุตสาหกรรมสำคัญในยุโรป</li><li>พ่ายแพ้เมื่อสงครามสิ้นสุดลง</li></ul></div></div><p class="small" style="margin-top:14px">หมายเหตุ: คำว่า “ไตรภาคี” ใช้เรียกข้อตกลงเดิมของอังกฤษ ฝรั่งเศส และรัสเซีย ส่วน “ฝ่ายสัมพันธมิตร” เป็นคำเรียกกลุ่มประเทศฝ่ายเดียวกันในช่วงสงคราม</p></section>
+<section class="wrap" id="timeline" style="background:#e5dac5;max-width:none"><div style="max-width:1072px;margin:auto"><div class="section-kicker">04 // CHRONOLOGY</div><h2 class="section-title">เส้นเวลา: จากวิกฤตสู่สงครามโลก</h2><p class="lead">เลือกอ่านเหตุการณ์สำคัญตามลำดับเวลา ตั้งแต่ชนวนเหตุในบอลข่านจนถึงการสงบศึก</p><div class="timeline"><article class="event"><time>28 มิถุนายน 1914</time><h3>การลอบปลงพระชนม์ที่ซาราเยโว</h3><p>อาร์ชดยุกฟรานซ์ เฟอร์ดินานด์ รัชทายาทแห่งออสเตรีย-ฮังการี ถูกลอบปลงพระชนม์ที่เมืองซาราเยโว</p></article><article class="event"><time>28 กรกฎาคม 1914</time><h3>ออสเตรีย-ฮังการีประกาศสงครามกับเซอร์เบีย</h3><p>วิกฤตการณ์ทวีความรุนแรงและเริ่มขยายไปสู่ประเทศมหาอำนาจ</p></article><article class="event"><time>ปลายกรกฎาคม – ต้นสิงหาคม 1914</time><h3>การระดมพลและการประกาศสงคราม</h3><p>รัสเซียระดมพล เยอรมนีประกาศสงครามกับรัสเซียและฝรั่งเศส และบุกผ่านเบลเยียม ทำให้อังกฤษเข้าร่วมสงคราม</p></article><article class="event"><time>1916</time><h3>สงครามเวอร์เดิงและซอมม์</h3><p>การรบขนาดใหญ่บนแนวรบตะวันตกสะท้อนลักษณะสงครามสนามเพลาะและการสูญเสียอย่างมหาศาล</p></article><article class="event"><time>1917</time><h3>จุดเปลี่ยนของสงคราม</h3><p>รัสเซียเผชิญการปฏิวัติและถอนตัวจากสงครามในเวลาต่อมา ขณะที่สหรัฐอเมริกาเข้าร่วมฝ่ายสัมพันธมิตร</p></article><article class="event"><time>11 พฤศจิกายน 1918</time><h3>การสงบศึก</h3><p>เยอรมนียอมรับการสงบศึก เป็นการยุติการสู้รบครั้งใหญ่ในสงครามโลกครั้งที่ 1</p></article><article class="event"><time>28 มิถุนายน 1919</time><h3>สนธิสัญญาแวร์ซาย</h3><p>มีการลงนามสนธิสัญญาสันติภาพกับเยอรมนี วางเงื่อนไขหลังสงครามและกำหนดความรับผิดชอบของเยอรมนี</p></article></div></div></section>
+<section class="wrap" id="warfare"><div class="section-kicker">05 // INDUSTRIAL WARFARE</div><h2 class="section-title">ร่องรอยของสงครามอุตสาหกรรม</h2><p class="lead">สงครามโลกครั้งที่ 1 ใช้เทคโนโลยีและอุตสาหกรรมเข้ามามีบทบาทมากขึ้น ส่งผลให้รูปแบบการรบเปลี่ยนแปลงไปอย่างชัดเจน</p><div class="grid2" style="margin-top:25px"><article class="paper-card feature"><div class="symbol">🛡️</div><div><h3>หน้ากากป้องกันแก๊ส</h3><p>ถูกพัฒนาขึ้นเพื่อช่วยป้องกันทหารจากสารเคมีที่ใช้ในสนามรบ</p></div></article><article class="paper-card feature"><div class="symbol">✈️</div><div><h3>เครื่องบิน</h3><p>เริ่มมีบทบาทด้านการลาดตระเวน การสังเกตการณ์ และการรบทางอากาศ</p></div></article><article class="paper-card feature"><div class="symbol">🚜</div><div><h3>รถถัง</h3><p>ถูกนำมาใช้เพื่อช่วยเคลื่อนกำลังผ่านพื้นที่สนามเพลาะและแนวป้องกัน</p></div></article><article class="paper-card feature"><div class="symbol">🚢</div><div><h3>เรือดำน้ำ</h3><p>มีบทบาทสำคัญในสงครามทางทะเล โดยเฉพาะการโจมตีเรือขนส่ง</p></div></article></div><div class="quote">สงครามอุตสาหกรรมแสดงให้เห็นว่าเทคโนโลยีสามารถเปลี่ยนรูปแบบการสู้รบ และเพิ่มผลกระทบต่อทหารกับพลเรือนได้อย่างมาก</div></section>
+<section class="wrap" id="outcome" style="background:#e5dac5;max-width:none"><div style="max-width:1072px;margin:auto"><div class="section-kicker">06 // CONSEQUENCES</div><h2 class="section-title">ผลพวงมหภาค: โลกหลังสงคราม</h2><div class="grid2" style="margin-top:24px"><article class="paper-card"><h3>การล่มสลายของจักรวรรดิ</h3><p>จักรวรรดิรัสเซีย เยอรมนี ออสเตรีย-ฮังการี และออตโตมัน ล่มสลายหรือเปลี่ยนแปลงโครงสร้างการปกครองอย่างสำคัญ</p></article><article class="paper-card"><h3>การเปลี่ยนแปลงพรมแดน</h3><p>เกิดรัฐใหม่และมีการจัดระเบียบดินแดนในยุโรปและตะวันออกกลาง</p></article><article class="paper-card"><h3>ผลกระทบทางเศรษฐกิจ</h3><p>หลายประเทศเผชิญหนี้สิน ความเสียหายทางเศรษฐกิจ และภาระในการฟื้นฟูหลังสงคราม</p></article><article class="paper-card"><h3>สนธิสัญญาแวร์ซาย</h3><p>สนธิสัญญาปี 1919 กำหนดเงื่อนไขต่อเยอรมนี ทั้งด้านดินแดน การทหาร และค่าปฏิกรรมสงคราม</p></article></div><div class="quote">บทเรียนสำคัญ: สันติภาพที่ยั่งยืนต้องอาศัยความร่วมมือ การเจรจา และการแก้ไขความขัดแย้งโดยคำนึงถึงผลกระทบระยะยาว</div></div></section>
+<section class="wrap" id="quiz"><div class="section-kicker">07 // INTERACTIVE CHALLENGE</div><h2 class="section-title">THE GREAT WAR CHALLENGE</h2><p class="lead">ตอบคำถาม 15 ข้อ ข้อละ 1 คะแนน ต้องได้อย่างน้อย 12 คะแนนจึงจะปลดล็อกเกียรติบัตร</p>
+<div class="game-shell"><div id="gameIntro" class="game-intro"><div class="game-emblem">✦</div><span class="tag">HISTORY KNOWLEDGE MISSION</span><h3>พร้อมเข้าสู่สนามทดสอบหรือยัง?</h3><p>15 ข้อ · สุ่มลำดับ · เวลาข้อละ 25 วินาที</p><label class="name-label" for="playerName">ชื่อ–นามสกุลสำหรับเกียรติบัตร</label><input id="playerName" class="player-name" maxlength="80" placeholder="กรอกชื่อและนามสกุลของคุณ"><button class="game-btn" id="startGame" type="button">เริ่มภารกิจ</button><p class="game-note">เกณฑ์ผ่าน 12/15 คะแนน</p></div>
+<div id="gamePlay" class="hidden"><div class="game-top"><span id="questionCounter">ข้อ 1 / 15</span><span id="scoreLive">คะแนน 0</span></div><div class="progress-track"><div id="progressBar"></div></div><div class="timer-line"><span>เวลาที่เหลือ</span><strong id="timerText">25</strong></div><div class="timer-track"><div id="timerBar"></div></div><div class="helper" id="helper"><div class="helper-wait">ผู้ช่วยนักจดหมายเหตุจะมาใบ้ตอนเหลือ 10 วินาที</div><div class="helper-pop"><svg class="chibi" viewBox="0 0 160 170" aria-hidden="true">
+<g stroke="#4a241f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 18C36 18 24 52 25 86C26 112 14 132 18 150C28 148 30 142 33 137C33 152 40 160 52 165C50 156 52 150 56 146H104C108 150 110 156 108 165C120 160 127 152 127 137C130 142 132 148 142 150C146 132 134 112 135 86C136 52 124 18 80 18Z" fill="#a5663f"/>
+<path d="M40 168C42 137 52 119 66 115H94C108 119 118 137 120 168Z" fill="#b59b6d"/>
+<path d="M66 115L80 139L94 115C89 111 71 111 66 115Z" fill="#fff6e4"/>
+<path d="M66 115L57 126L72 132L80 139M94 115L103 126L88 132L80 139" fill="#c9b085"/>
+<path d="M80 120L67 114Q64 122 68 128ZM80 120L93 114Q96 122 92 128Z" fill="#b83c34"/><circle cx="80" cy="120" r="4" fill="#932a25"/>
+<path d="M36 68C36 46 54 36 80 36S124 46 124 68C126 96 104 113 80 113S34 96 36 68Z" fill="#ffe6d2"/>
+<path d="M33 82C26 44 48 28 80 28S134 44 127 82C124 74 118 68 116 58C111 65 104 68 98 68C101 62 101 56 99 52C91 66 76 72 62 71C68 65 70 60 70 54C63 64 54 68 46 68C40 70 36 75 33 82Z" fill="#b9764a"/>
+<path d="M37 70C30 92 36 108 30 122C44 116 48 100 45 82M123 70C130 92 124 108 130 122C116 116 112 100 115 82" fill="#b9764a"/>
+<path d="M28 44C24 12 92-4 128 22C144 34 138 48 122 45C92 34 58 34 28 44Z" fill="#c0433a"/>
+<path d="M31 43Q72 28 126 43" fill="none" stroke="#8a2823" stroke-width="5"/>
+<path d="M86 10Q86 3 92 2" fill="none" stroke-width="4"/>
+<circle cx="50" cy="29" r="8" fill="#f0cd7c"/>
+<path d="M50 24l1.5 3.4 3.6.3-2.7 2.4.8 3.6-3.2-1.9-3.2 1.9.8-3.6-2.7-2.4 3.6-.3z" fill="#b83c34" stroke="none"/>
+<path d="M49 82Q58 72 67 82M93 82Q102 72 111 82" fill="none" stroke-width="3.6"/>
+<path d="M49 82l-4 2M111 82l4 2" fill="none"/>
+<path d="M69 89Q80 87 91 89Q89 105 80 105T69 89Z" fill="#c8504a"/>
+<path d="M73 100Q80 94 87 100Q84 104 80 104T73 100Z" fill="#ff9d90" stroke="none"/>
+<g stroke="none" fill="#ff8f93" opacity=".55"><ellipse cx="50" cy="93" rx="9" ry="5.5"/><ellipse cx="110" cy="93" rx="9" ry="5.5"/></g>
+<path d="M46 95l3-5M52 96l3-5M104 96l3-5M110 95l3-5" fill="none" stroke="#d9605f" stroke-width="1.5"/>
+<path d="M45 168C45 150 56 141 68 140L76 156L60 168ZM115 168C115 150 104 141 92 140L84 156L100 168Z" fill="#a68c60"/>
+<path d="M62 146Q68 139 75 141L81 153L71 162Q62 158 62 146ZM98 146Q92 139 85 141L79 153L89 162Q98 158 98 146Z" fill="#fff6e4"/>
+<path d="M73 145C69 133 77 126 80 134C83 126 91 133 87 145L84 153H76Z" fill="#ffe6d2"/>
+<path d="M80 134V150M76 139l8 4M76 145l8 4" fill="none" stroke-width="1.6"/>
+</g>
+<g fill="#ff7f8e" stroke="#c9505f" stroke-width="1"><g transform="translate(14 62) rotate(-18) scale(1.3)"><path class="heart" d="M0 4C-9-3-6-10 0-5C6-10 9-3 0 4Z"/></g><g transform="translate(147 68) rotate(16)"><path class="heart h2" d="M0 4C-9-3-6-10 0-5C6-10 9-3 0 4Z"/></g><g transform="translate(145 14) rotate(12) scale(.8)"><path class="heart h3" d="M0 4C-9-3-6-10 0-5C6-10 9-3 0 4Z"/></g></g>
+</svg><div class="helper-bubble" aria-live="polite"><b>ขอใบ้ให้นะ~ ♡</b><span id="hintText"></span></div></div></div><div class="question-panel"><div class="question-topic" id="questionTopic"></div><h3 id="questionText"></h3><div id="answerOptions" class="answer-options"></div><div id="answerFeedback" class="answer-feedback" aria-live="polite"></div><button id="nextQuestion" class="game-btn hidden" type="button">ข้อต่อไป →</button></div></div><div id="gameResult" class="hidden"></div><div id="certificate" class="certificate hidden"></div></div></section>
+<section class="wrap" id="credits" style="padding-top:10px"><div class="paper-card"><div class="section-kicker">PROJECT CREDITS</div><h2 class="section-title">ผู้จัดทำ</h2><p class="lead">รายงานประกอบการเรียนรายวิชาประวัติศาสตร์</p><div class="grid2"><p class="people">นายกฤตเมต เร่งเร็ว <span class="small">เลขที่ 5</span></p><p class="people">นายภูมินทร์ ยะแสง <span class="small">เลขที่ 6</span></p><p class="people">นายวชิรวิทย์ ชาวน่าน <span class="small">เลขที่ 9</span></p><p class="people">นายศุกลวัฒน์ กวนฮางฮอง <span class="small">เลขที่ 11</span></p></div></div></section>
+</main>
+<footer><strong>THE GREAT WAR ARCHIVE</strong><p>มหาสงครามโลกครั้งที่ 1 · 1914—1918</p><p>เว็บไซต์เพื่อการศึกษา | รายวิชาประวัติศาสตร์</p><p>จัดทำจากเอกสารประกอบการเรียนที่ได้รับ และเรียบเรียงเพื่อการศึกษา</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const bank=[
+['ORIGINS','เหตุการณ์ใดเป็นชนวนสำคัญที่เร่งให้เกิดสงครามโลกครั้งที่ 1?',['การลอบปลงพระชนม์อาร์ชดยุกฟรานซ์ เฟอร์ดินานด์','การลงนามสนธิสัญญาแวร์ซาย','การปฏิวัติรัสเซีย','การก่อตั้งองค์การสหประชาชาติ'],0,'การลอบปลงพระชนม์ที่ซาราเยโวเมื่อ 28 มิถุนายน 1914 เป็นชนวนสำคัญของวิกฤตการณ์เดือนกรกฎาคม','เป็นเหตุร้ายที่เกิดกับรัชทายาทคนหนึ่ง ในเดือนมิถุนายน 1914'],
+['CHRONOLOGY','สงครามโลกครั้งที่ 1 เกิดขึ้นในช่วงปีใด?',['1912–1916','1914–1918','1918–1922','1939–1945'],1,'สงครามเริ่มในปี 1914 และการสู้รบหลักยุติด้วยการสงบศึกในปี 1918','สงครามกินเวลาราว 4 ปี และเกิดก่อนสงครามโลกครั้งที่ 2 ประมาณ 20 ปี'],
+['ALLIANCES','ประเทศใดเป็นสมาชิกสำคัญของมหาอำนาจกลาง?',['ฝรั่งเศส','สหราชอาณาจักร','เยอรมนี','รัสเซีย'],2,'เยอรมนีเป็นหนึ่งในมหาอำนาจกลาง ร่วมกับออสเตรีย-ฮังการีและพันธมิตรอื่น','ประเทศนี้มีเมืองหลวงคือกรุงเบอร์ลิน'],
+['CAUSES','ข้อใดหมายถึงการแข่งขันแสวงหาอาณานิคมและอิทธิพล?',['ชาตินิยม','จักรวรรดินิยม','สันติวิธี','ประชาธิปไตย'],1,'จักรวรรดินิยมคือการขยายอำนาจและอิทธิพลเหนือดินแดนอื่น','นึกถึงประเทศใหญ่ที่อยากครอบครองดินแดนไกลบ้านเพิ่มขึ้นเรื่อย ๆ'],
+['BALKANS','เมืองใดเป็นสถานที่เกิดเหตุลอบปลงพระชนม์อาร์ชดยุกฟรานซ์ เฟอร์ดินานด์?',['ปารีส','เบอร์ลิน','ซาราเยโว','ลอนดอน'],2,'เหตุการณ์เกิดขึ้นที่เมืองซาราเยโว ในแคว้นบอสเนีย','เมืองนี้อยู่ในแคว้นบอสเนีย บนคาบสมุทรบอลข่าน'],
+['CHRONOLOGY','ออสเตรีย-ฮังการีประกาศสงครามกับเซอร์เบียวันที่เท่าใด?',['28 มิถุนายน 1914','28 กรกฎาคม 1914','11 พฤศจิกายน 1918','28 มิถุนายน 1919'],1,'ออสเตรีย-ฮังการีประกาศสงครามกับเซอร์เบียเมื่อ 28 กรกฎาคม 1914','ประมาณหนึ่งเดือนหลังเหตุลอบปลงพระชนม์ในเดือนมิถุนายน 1914'],
+['WARFARE','สงครามสนามเพลาะมีลักษณะเด่นอย่างไร?',['การรบทางทะเลเป็นหลัก','การตั้งแนวป้องกันและเผชิญหน้ากันเป็นเวลานาน','การรบเฉพาะในเมืองหลวง','ไม่มีการใช้ปืนใหญ่'],1,'แนวสนามเพลาะทำให้การรบหลายพื้นที่ยืดเยื้อและเคลื่อนแนวหน้าได้ยาก','ลองนึกภาพทหารขุดแนวหลุมยาว ๆ แล้วประจำอยู่ในนั้นนานเป็นเดือน'],
+['TECHNOLOGY','เครื่องบินในสงครามโลกครั้งที่ 1 มีบทบาทเริ่มแรกที่สำคัญด้านใด?',['การลาดตระเวนและสังเกตการณ์','การขนส่งรถถัง','การเดินเรือใต้น้ำ','การสื่อสารผ่านดาวเทียม'],0,'เครื่องบินถูกใช้เพื่อสังเกตการณ์และลาดตระเวน ก่อนพัฒนาบทบาทด้านการรบทางอากาศ','ตอนแรกเครื่องบินเป็นเหมือน “ดวงตาบนฟ้า” คอยดูข้าศึก'],
+['TECHNOLOGY','อุปกรณ์ใดพัฒนาขึ้นเพื่อช่วยป้องกันทหารจากสารเคมี?',['กล้องส่องทางไกล','หน้ากากป้องกันแก๊ส','เข็มทิศ','เสื้อชูชีพ'],1,'หน้ากากป้องกันแก๊สช่วยลดการสัมผัสสารเคมีในสนามรบ','เป็นของที่สวมบนใบหน้า เพื่อให้หายใจได้อย่างปลอดภัย'],
+['TURNING POINT','ประเทศใดเข้าร่วมฝ่ายสัมพันธมิตรในปี 1917?',['สหรัฐอเมริกา','สเปน','สวิตเซอร์แลนด์','เนเธอร์แลนด์'],0,'สหรัฐอเมริกาประกาศเข้าร่วมสงครามในปี 1917','ประเทศนี้อยู่อีกฟากของมหาสมุทรแอตแลนติก'],
+['EASTERN FRONT','เหตุการณ์ใดทำให้รัสเซียเปลี่ยนแปลงบทบาทและถอนตัวจากสงครามในเวลาต่อมา?',['การปฏิวัติรัสเซีย','การปฏิวัติฝรั่งเศส','การรวมชาติเยอรมนี','สงครามไครเมีย'],0,'การปฏิวัติรัสเซียในปี 1917 นำไปสู่การเปลี่ยนแปลงทางการเมืองและการถอนตัวจากสงคราม','ในปี 1917 ผู้ปกครองเดิมของรัสเซียถูกโค่นล้มจากภายในประเทศ'],
+['BATTLES','สมรภูมิใดเป็นหนึ่งในการรบขนาดใหญ่ที่มีชื่อเสียงในปี 1916?',['วอเตอร์ลู','ซอมม์','เกตตีสเบิร์ก','มิดเวย์'],1,'ยุทธการซอมม์เกิดขึ้นในปี 1916 บนแนวรบด้านตะวันตก','ชื่อสมรภูมินี้มาจากแม่น้ำสายหนึ่งทางตอนเหนือของฝรั่งเศส'],
+['ARMISTICE','วันสงบศึกของสงครามโลกครั้งที่ 1 คือวันใด?',['1 กันยายน 1939','11 พฤศจิกายน 1918','28 มิถุนายน 1919','4 กรกฎาคม 1917'],1,'การสงบศึกมีผลในวันที่ 11 พฤศจิกายน 1918','อยู่ช่วงปลายปี ของปีสุดท้ายของสงคราม'],
+['TREATY','สนธิสัญญาแวร์ซายลงนามในปีใด?',['1914','1916','1918','1919'],3,'สนธิสัญญาแวร์ซายลงนามเมื่อวันที่ 28 มิถุนายน 1919','ลงนามในปีถัดจากปีที่มีการสงบศึก'],
+['CONSEQUENCES','ข้อใดเป็นผลสำคัญของสงครามโลกครั้งที่ 1?',['จักรวรรดิสำคัญหลายแห่งล่มสลาย','ไม่มีการเปลี่ยนแปลงพรมแดน','ยุโรปไม่มีความเสียหายทางเศรษฐกิจ','สงครามยุติลงในปี 1939'],0,'จักรวรรดิรัสเซีย เยอรมนี ออสเตรีย-ฮังการี และออตโตมัน ล่มสลายหรือเปลี่ยนแปลงอย่างมาก','ลองนึกว่าหลังสงคราม รัสเซียและออตโตมันเป็นอย่างไร']
+];
+let deck=[],idx=0,score=0,left=25,tick=null,locked=false,player='';
+const el=id=>document.getElementById(id);
+function mix(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function start(){player=el('playerName').value.trim();if(!player){el('playerName').focus();return;}deck=mix(bank);idx=0;score=0;el('gameIntro').classList.add('hidden');el('gameResult').classList.add('hidden');el('certificate').classList.add('hidden');el('gamePlay').classList.remove('hidden');show();}
+function show(){locked=false;left=25;let q=deck[idx];el('questionCounter').textContent=`ข้อ ${idx+1} / 15`;el('scoreLive').textContent=`คะแนน ${score}`;el('progressBar').style.width=(idx/15*100)+'%';el('questionTopic').textContent=q[0]+' // ARCHIVE QUESTION';el('questionText').textContent=q[1];el('helper').classList.remove('show');el('hintText').textContent='';el('answerFeedback').textContent='';el('answerFeedback').className='answer-feedback';el('nextQuestion').classList.add('hidden');el('answerOptions').innerHTML='';q[2].forEach((v,i)=>{let b=document.createElement('button');b.type='button';b.className='answer-choice';b.textContent=String.fromCharCode(65+i)+'. '+v;b.onclick=()=>answer(i);el('answerOptions').appendChild(b);});clock();clearInterval(tick);tick=setInterval(()=>{left--;clock();if(left===10){el('hintText').textContent=q[5];el('helper').classList.add('show');}if(left<=0){clearInterval(tick);answer(-1);}},1000);}
+function clock(){el('timerText').textContent=left;el('timerBar').style.width=(left/25*100)+'%';}
+function answer(n){if(locked)return;locked=true;clearInterval(tick);let q=deck[idx],buttons=[...el('answerOptions').children];buttons.forEach((b,i)=>{b.disabled=true;if(i===q[3])b.classList.add('correct');if(i===n&&n!==q[3])b.classList.add('wrong');});let f=el('answerFeedback');if(n===q[3]){score++;f.textContent='ถูกต้อง! '+q[4];f.classList.add('good');}else{f.textContent=(n<0?'หมดเวลาแล้ว · ':'ยังไม่ถูกต้อง · ')+'คำตอบคือ '+q[2][q[3]]+'. '+q[4];f.classList.add('bad');}el('scoreLive').textContent='คะแนน '+score;el('nextQuestion').textContent=idx===14?'ดูผลคะแนน':'ข้อต่อไป →';el('nextQuestion').classList.remove('hidden');}
+function next(){idx++;if(idx<15)show();else finish();}
+function safe(t){return t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function finish(){clearInterval(tick);el('gamePlay').classList.add('hidden');let ok=score>=12;el('gameResult').classList.remove('hidden');el('gameResult').innerHTML=`<div class="game-result-card"><span class="tag">MISSION COMPLETE</span><div class="result-score">${score} / 15</div><div class="result-status">${ok?'ผ่านภารกิจสำเร็จ!':'ยังไม่ผ่านเกณฑ์'}</div><p>${ok?'ยินดีด้วย คุณปลดล็อกเกียรติบัตรแล้ว':'ต้องได้อย่างน้อย 12 คะแนนจึงจะได้รับเกียรติบัตร ลองทบทวนแล้วเล่นใหม่ได้เลย'}</p><button class="game-btn" id="replay">เล่นอีกครั้ง</button></div>`;el('replay').onclick=reset;if(ok){el('certificate').classList.remove('hidden');el('certificate').innerHTML=`<canvas id="certCanvas" width="2000" height="1414" role="img" aria-label="เกียรติบัตรของ ${safe(player)} คะแนน ${score} จาก 15"></canvas><div class="certificate-actions"><button id="downloadCert" disabled>ดาวน์โหลดเกียรติบัตร PDF</button><button class="again" id="againCert">เล่นอีกครั้ง</button></div>`;el('downloadCert').onclick=downloadCertificate;el('againCert').onclick=reset;renderCertificate(el('certCanvas'),el('downloadCert'),player,score);}}
+
+
+/* ---------- เกียรติบัตร: วาดบน canvas ขนาดคงที่ (สัดส่วน A4 แนวนอน) ---------- */
+async function renderCertificate(canvas,btn,name,points){
+  const date=new Intl.DateTimeFormat('th-TH',{dateStyle:'long'}).format(new Date());
+  const text='เกียรติบัตรขอมอบฉบับนี้เพื่อแสดงว่าได้ผ่านกิจกรรมทดสอบความรู้เรื่องมหาสงครามโลกครั้งที่คะแนนเกณฑ์ภารกิจสำเร็จวันที่ออกให้ THE GREAT WAR ARCHIVE 0123456789'+name+date;
+  try{
+    const fonts=['700 100px Kanit','600 100px Kanit','500 40px Prompt','400 40px Prompt'];
+    await Promise.race([Promise.all(fonts.map(f=>document.fonts.load(f,text))),new Promise(r=>setTimeout(r,4000))]);
+  }catch(e){}
+  drawCertificate(canvas,name,points,date);
+  btn.disabled=false;
+}
+
+function drawCertificate(canvas,name,points,date){
+  const c=canvas.getContext('2d'),W=2000,H=1414,CX=W/2,TAU=Math.PI*2;
+  const INK='#211c19',RED='#8c302b',GOLD='#a8884f',GOLD2='#d4b77c',BROWN='#54463a';
+  const txt=(s,x,y,size,color,weight=400,family='Prompt',max)=>{
+    c.fillStyle=color;c.textAlign='center';c.textBaseline='alphabetic';
+    c.font=`${weight} ${size}px ${family}, sans-serif`;
+    if(max)while(c.measureText(s).width>max&&size>24){size-=2;c.font=`${weight} ${size}px ${family}, sans-serif`;}
+    c.fillText(s,x,y);
+  };
+  // ตัวอักษรอังกฤษแบบเว้นช่องไฟ (ห้ามใช้กับภาษาไทย เพราะสระและวรรณยุกต์จะหลุด)
+  const spaced=(s,x,y,size,color,gap,weight=600)=>{
+    c.font=`${weight} ${size}px Kanit, sans-serif`;c.fillStyle=color;c.textAlign='left';
+    const chars=[...s],total=chars.reduce((t,ch)=>t+c.measureText(ch).width+gap,-gap);
+    let px=x-total/2;chars.forEach(ch=>{c.fillText(ch,px,y);px+=c.measureText(ch).width+gap;});
+  };
+  const line=(x1,y1,x2,y2,color,w=2)=>{c.strokeStyle=color;c.lineWidth=w;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke();};
+  const box=(m,color,w)=>{c.strokeStyle=color;c.lineWidth=w;c.strokeRect(m,m,W-2*m,H-2*m);};
+  const circle=(x,y,r,fill,stroke,w=2)=>{c.beginPath();c.arc(x,y,r,0,TAU);if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.lineWidth=w;c.stroke();}};
+  const diamond=(x,y,r,color)=>{c.fillStyle=color;c.beginPath();c.moveTo(x,y-r);c.lineTo(x+r,y);c.lineTo(x,y+r);c.lineTo(x-r,y);c.closePath();c.fill();};
+  const leaf=(x,y,angle,len,color)=>{c.save();c.translate(x,y);c.rotate(angle);c.fillStyle=color;c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(len*.5,-len*.34,len,0);c.quadraticCurveTo(len*.5,len*.34,0,0);c.fill();c.restore();};
+
+  // กระดาษเก่า
+  const bg=c.createRadialGradient(CX,H*.45,100,CX,H/2,1200);
+  bg.addColorStop(0,'#fffaf0');bg.addColorStop(.6,'#f2e8d2');bg.addColorStop(1,'#d9c49d');
+  c.fillStyle=bg;c.fillRect(0,0,W,H);
+  let seed=1914;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  for(let i=0;i<9000;i++){c.fillStyle=`rgba(110,80,40,${.03+rnd()*.09})`;c.fillRect(rnd()*W,rnd()*H,1+rnd()*2.5,1+rnd()*2.5);}
+
+  // ลายน้ำเข็มทิศแผนที่ + ปี
+  c.save();c.globalAlpha=.09;
+  [250,330,345].forEach(r=>circle(CX,720,r,null,'#8a6a35',3));
+  for(let i=0;i<72;i++){const a=i*TAU/72,r=i%9?318:290;line(CX+Math.cos(a)*r,720+Math.sin(a)*r,CX+Math.cos(a)*330,720+Math.sin(a)*330,'#8a6a35',3);}
+  for(let i=0;i<8;i++){const a=i*TAU/8,r=i%2?270:440;c.fillStyle='#8a6a35';c.beginPath();c.moveTo(CX+Math.cos(a)*r,720+Math.sin(a)*r);c.lineTo(CX+Math.cos(a+.22)*90,720+Math.sin(a+.22)*90);c.lineTo(CX,720);c.closePath();c.fill();}
+  c.restore();
+
+  // กรอบ
+  box(22,INK,44);box(52,GOLD2,6);box(70,GOLD,2);box(92,RED,4);box(104,GOLD,2);
+  [[92,92,1,1],[W-92,92,-1,1],[92,H-92,1,-1],[W-92,H-92,-1,-1]].forEach(([x,y,sx,sy])=>{
+    c.save();c.translate(x,y);c.scale(sx,sy);
+    c.fillStyle=INK;c.fillRect(-18,-18,62,62);c.strokeStyle=GOLD2;c.lineWidth=3;c.strokeRect(-10,-10,46,46);
+    diamond(13,13,17,GOLD2);diamond(13,13,7,RED);
+    line(52,26,230,26,GOLD,4);line(26,52,26,230,GOLD,4);line(52,40,160,40,GOLD,2);line(40,52,40,160,GOLD,2);
+    diamond(244,26,9,RED);diamond(26,244,9,RED);
+    c.restore();
+  });
+
+  // แถบหัวเรื่อง
+  c.fillStyle=INK;c.beginPath();
+  [[540,128],[1460,128],[1425,168],[1460,208],[540,208],[575,168]].forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));
+  c.closePath();c.fill();
+  line(590,138,1410,138,GOLD,2);line(590,198,1410,198,GOLD,2);
+  spaced('THE GREAT WAR ARCHIVE',CX,181,36,'#f4e6c8',9);
+
+  // ชื่อเกียรติบัตร + ช่อใบมะกอก
+  c.save();c.shadowColor='#c7a96e';c.shadowOffsetX=4;c.shadowOffsetY=4;
+  txt('เกียรติบัตร',CX,365,138,'#73241f',700,'Kanit');c.restore();
+  [-1,1].forEach(side=>{
+    c.save();c.translate(CX,0);c.scale(side,1);
+    c.strokeStyle=GOLD;c.lineWidth=4;c.beginPath();c.moveTo(375,355);c.quadraticCurveTo(505,355,560,255);c.stroke();
+    for(let i=0;i<7;i++){const t=.1+i*.14,u=1-t,x=u*u*375+2*u*t*505+t*t*560,y=u*u*355+2*u*t*355+t*t*255;
+      leaf(x,y,-1.45-t*.2,48,GOLD);leaf(x,y,.12-t*.6,48,'#8d7442');}
+    c.restore();
+  });
+  spaced('CERTIFICATE OF ACHIEVEMENT',CX,432,32,'#86703f',10,500);
+  const rule=(y,half)=>{line(CX-half,y,CX-42,y,GOLD,3);line(CX+42,y,CX+half,y,GOLD,3);diamond(CX,y,15,RED);diamond(CX-29,y,7,GOLD);diamond(CX+29,y,7,GOLD);};
+  rule(474,420);
+
+  // ผู้รับ
+  txt('ขอมอบเกียรติบัตรฉบับนี้เพื่อแสดงว่า',CX,552,40,BROWN);
+  txt(name,CX,682,96,RED,600,'Kanit',1350);
+  line(380,728,1620,728,GOLD,3);diamond(380,728,11,GOLD);diamond(1620,728,11,GOLD);
+  txt('ได้ผ่านกิจกรรมทดสอบความรู้',CX,802,40,BROWN);
+  spaced('THE GREAT WAR CHALLENGE',CX,880,56,INK,5,700);
+  txt('เรื่อง มหาสงครามโลกครั้งที่ 1  (ค.ศ. 1914–1918)',CX,948,40,BROWN);
+
+  // ลวดหนาม
+  c.save();c.globalAlpha=.55;
+  line(330,1008,1670,1004,BROWN,2.5);line(330,1004,1670,1008,BROWN,2.5);
+  for(let x=375;x<1660;x+=92){line(x-10,992,x+10,1020,BROWN,3);line(x+10,992,x-10,1020,BROWN,3);}
+  c.restore();
+
+  // คะแนน (ซ้าย)
+  txt('คะแนนที่ได้',545,1085,32,BROWN,500);
+  txt(`${points} / 15`,545,1178,88,RED,700,'Kanit');
+  line(385,1204,705,1204,GOLD,3);
+  txt('ผ่านเกณฑ์ 12 คะแนนขึ้นไป',545,1250,30,BROWN);
+
+  // วันที่ (ขวา)
+  txt('ออกให้ ณ วันที่',1455,1085,32,BROWN,500);
+  txt(date,1455,1166,48,INK,600,'Kanit',380);
+  line(1295,1204,1615,1204,GOLD,3);
+  txt('HISTORY KNOWLEDGE MISSION',1455,1250,26,'#86703f',500,'Kanit');
+
+  // ตราประทับพร้อมริบบิ้น (กลาง)
+  [-1,1].forEach(side=>{
+    c.save();c.translate(CX,1160);c.rotate(-side*.38);
+    c.fillStyle=side<0?'#6e2420':RED;c.beginPath();c.moveTo(-36,40);c.lineTo(36,40);c.lineTo(36,162);c.lineTo(0,134);c.lineTo(-36,162);c.closePath();c.fill();
+    line(-18,50,-18,138,GOLD2,4);line(18,50,18,138,GOLD2,4);c.restore();
+  });
+  c.save();c.shadowColor='#0004';c.shadowBlur=18;c.shadowOffsetY=8;
+  c.fillStyle=GOLD;c.beginPath();
+  for(let i=0;i<80;i++){const a=i*TAU/80,r=i%2?116:128;c.lineTo(CX+Math.cos(a)*r,1150+Math.sin(a)*r);}
+  c.closePath();c.fill();c.restore();
+  const seal=c.createRadialGradient(CX-30,1115,10,CX,1150,110);
+  seal.addColorStop(0,'#b24a40');seal.addColorStop(1,'#702420');
+  circle(CX,1150,106,seal,'#ecd59f',5);circle(CX,1150,90,null,'#ecd59f',2);
+  txt('ARCHIVE',CX,1120,29,'#f8e8c2',600,'Kanit');
+  txt('HONOUR',CX,1157,29,'#f8e8c2',600,'Kanit');
+  txt('✦ 1918 ✦',CX,1200,27,'#f8e8c2',500,'Kanit');
+
+  // ดอกป๊อปปี้ สัญลักษณ์รำลึกสงครามโลกครั้งที่ 1
+  const poppy=(x,y,r)=>{
+    c.save();c.translate(x,y);
+    for(let i=0;i<5;i++){c.save();c.rotate(i*TAU/5+.3);
+      const g=c.createRadialGradient(0,0,r*.1,0,0,r);g.addColorStop(0,'#5e1714');g.addColorStop(.55,'#a9342c');g.addColorStop(1,'#c4564a');
+      c.fillStyle=g;c.beginPath();c.moveTo(0,0);c.bezierCurveTo(r*.15,-r*.75,r*1.1,-r*.7,r,0);c.bezierCurveTo(r*1.1,r*.7,r*.15,r*.75,0,0);c.fill();c.restore();}
+    circle(0,0,r*.25,INK);
+    for(let i=0;i<14;i++){const a=i*TAU/14;circle(Math.cos(a)*r*.36,Math.sin(a)*r*.36,r*.04,INK);}
+    c.restore();
+  };
+  [-1,1].forEach(side=>{
+    c.save();c.translate(CX+side*825,1245);c.scale(side,1);
+    c.strokeStyle='#5d6142';c.lineWidth=6;c.lineCap='round';
+    [[-85,-78],[20,-150],[-130,20]].forEach(([x,y])=>{c.beginPath();c.moveTo(20,55);c.quadraticCurveTo(x*.3,y*.2+30,x,y);c.stroke();});
+    leaf(5,35,-2.75,120,'#6f7350');leaf(15,40,-1.25,105,'#5d6142');
+    poppy(-85,-78,62);poppy(20,-150,42);poppy(-130,20,36);
+    c.restore();
+  });
+
+  // ตรายาง "ภารกิจสำเร็จ"
+  c.save();c.translate(1725,305);c.rotate(-.2);c.globalAlpha=.75;
+  circle(0,0,100,null,RED,7);circle(0,0,85,null,RED,3);
+  txt('ภารกิจสำเร็จ',0,14,32,RED,700,'Kanit');
+  txt('✦ ✦ ✦',0,-34,24,RED);txt('PASSED',0,55,28,RED,600,'Kanit');
+  c.restore();
+
+  // เครื่องบินปีกสองชั้น
+  c.save();c.translate(270,300);c.rotate(-.14);c.scale(.78,.78);c.globalAlpha=.6;c.fillStyle=BROWN;
+  const rr=(x,y,w,h,r)=>{c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.fill();};
+  c.beginPath();c.moveTo(105,-18);c.quadraticCurveTo(20,-30,-110,-8);c.lineTo(-110,4);c.quadraticCurveTo(0,30,105,14);c.closePath();c.fill();
+  rr(-20,-70,125,15,7);rr(-32,22,125,15,7);
+  [0,70].forEach(x=>{line(x,-58,x-8,24,BROWN,5);});
+  c.beginPath();c.moveTo(-85,-8);c.lineTo(-128,-52);c.lineTo(-108,-4);c.closePath();c.fill();
+  rr(108,-48,8,92,4);circle(55,58,16,BROWN);line(55,25,55,58,BROWN,6);
+  c.restore();
+}
+
+async function downloadCertificate(){
+  const btn=el('downloadCert');
+  const old=btn.textContent;
+  btn.disabled=true;btn.textContent='กำลังเตรียมไฟล์...';
+  try{
+    if(!window.jspdf || !window.jspdf.jsPDF){
+      throw new Error('โหลดระบบสร้าง PDF ไม่สำเร็จ กรุณาตรวจสอบอินเทอร์เน็ตแล้วลองอีกครั้ง');
+    }
+    const img=el('certCanvas').toDataURL('image/jpeg',0.94);
+    const pdf=new window.jspdf.jsPDF({orientation:'landscape',unit:'mm',format:'a4'});
+    pdf.addImage(img,'JPEG',0,0,297,210);
+    const safeName=(player||'ผู้ผ่านกิจกรรม').replace(/[\\/:*?"<>|]/g,'_');
+    pdf.save('เกียรติบัตร_THE_GREAT_WAR_'+safeName+'.pdf');
+  }catch(err){
+    alert(err.message||'ไม่สามารถสร้างไฟล์ PDF ได้ กรุณาลองใหม่อีกครั้ง');
+  }finally{
+    btn.disabled=false;btn.textContent=old;
+  }
+}
+function reset(){clearInterval(tick);el('gameResult').classList.add('hidden');el('certificate').classList.add('hidden');el('gamePlay').classList.add('hidden');el('gameIntro').classList.remove('hidden');}
+el('startGame').onclick=start;el('nextQuestion').onclick=next;el('playerName').addEventListener('keydown',e=>{if(e.key==='Enter')start();});
+</script>
+</body></html>
